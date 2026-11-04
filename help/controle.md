@@ -1,4 +1,5 @@
 # controle
+[Voltar ao indice](index.md)
 
 [controle_alteracoes](alteracoes/controle_alteracoes.md)
 

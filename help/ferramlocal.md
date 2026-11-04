@@ -1,4 +1,5 @@
 atualizacoes diarias ou quando necessarias
+[Voltar ao indice](index.md)
 
 programas/executaveis f:/sistema/ferramen c:/sistema/ferramen
 	ferramen.exe imgfer.exe imgme01.exe wrptx.exe

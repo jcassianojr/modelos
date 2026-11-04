@@ -1,4 +1,5 @@
 rodar layout na estacao de trabalho
+[Voltar ao indice](../index.md)
 
 atualizacao do programa
 /sistema/crm/crm.exe c:/sistema/crm

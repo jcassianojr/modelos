@@ -1,14 +1,15 @@
 # Mensagens
+[Voltar ao indice](../index.md)
 
 # Mensagens
 
-[mensagens](mensagens.md) ››
+[mensagens](mensagens.md) ??????
 
 [![Parent](lib/imgarrowup.png)](mensagens.md) [![Previous](lib/imgarrowleft.png)](mensagens.md) [![Next](lib/imgarrowright.png)](MensagensNova.md)
 
 
 
-Algumas Atividades do sistema Geram mensagens, tais como inclusão exclusao arquivo chaves
+Algumas Atividades do sistema Geram mensagens, tais como inclus??o exclusao arquivo chaves
 
 
 
@@ -22,7 +23,7 @@ Numero: Numero Interno do Sistema
 
 Erro: Codigo Erro Interno do Sistema
 
-Data/Hora da Criaçao da Mensagem
+Data/Hora da Cria??ao da Mensagem
 
 De: Quem Emitiu a Mensagem(Ou Usuario do sistema)
 
@@ -48,7 +49,7 @@ Texto: Conteudo da Mensagem
 
 {bmc bm5.BMP}Encerrar: Encerra Consulta Mensagens
 
-Setas {bmc bm9.BMP}Retorna um Mensagem {bmc bm10.BMP}Avança um Mensagem,
+Setas {bmc bm9.BMP}Retorna um Mensagem {bmc bm10.BMP}Avan??a um Mensagem,
 
 
 
@@ -56,7 +57,7 @@ Setas {bmc bm9.BMP}Retorna um Mensagem {bmc bm10.BMP}Avança um Mensagem,
 
 *Created with the Personal Edition of HelpNDoc: [Full-featured Kindle eBooks generator*](https://www.helpndoc.com/feature-tour/create-ebooks-for-amazon-kindle)
 
-Copyright © /<Dates/> by /<Authors/>. All Rights Reserved.
+Copyright ?? /<Dates/> by /<Authors/>. All Rights Reserved.
 
 ***
 _Created with the Personal Edition of HelpNDoc: [What is a Help Authoring tool?](https://www.helpauthoringsoftware.com/articles/what-is-a-help-authoring-tool/)_

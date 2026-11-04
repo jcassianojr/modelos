@@ -1,5 +1,6 @@
 # xsharpexe
+[Voltar ao indice](index.md)
 
-pasta com os executáveis em xsharp
+pasta com os execut??veis em xsharp
 
 ***

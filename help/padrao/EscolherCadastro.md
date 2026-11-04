@@ -1,7 +1,8 @@
 # Escolher Cadastro
+[Voltar ao indice](../index.md)
 
 
-[fotos](fotos.md) ››
+[fotos](fotos.md) ??????
 
 [![Parent](lib/imgarrowup.png)](fotos.md) [![Previous](lib/imgarrowleft.png)](fotos.md) [![Next](lib/imgarrowright.png)](EditarCadastro.md)
 
@@ -9,27 +10,27 @@ Escolhendo Codigo
 
 ![Image](lib/libNewItem32.png)
 
-Botões e Icones
+Bot??es e Icones
 
-#### Tomadas de Decisões
+#### Tomadas de Decis??es
 
 ![Image](lib/libimagessair.gif)Retornar
 
-#### Manutenção de Cadastro
+#### Manuten????o de Cadastro
 
 ![Image](lib/libimagesnew.gif)Incluir um Registro
 
 Clique na Lista no codigo Desejado
 
-e depois clique no botão Para
+e depois clique no bot??o Para
 
 ![Image](lib/libimagesdelete.gif)Deletar um Registro
 
 ![Image](lib/libimagesopen.gif) Edita o Registro
 
-#### Movimentação nos Cadastro
+#### Movimenta????o nos Cadastro
 
 ![Image](lib/libimagesfind.gif)Localiza Um Registro
 
-Copyright © /<Dates/> by /<Authors/>. All Rights Reserved.
+Copyright ?? /<Dates/> by /<Authors/>. All Rights Reserved.
 

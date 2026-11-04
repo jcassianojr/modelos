@@ -1,6 +1,7 @@
 
 
 [Voltar para o Banco](../banco.md)
+[Voltar ao indice](../index.md)
 
 
 22/07/2026: 

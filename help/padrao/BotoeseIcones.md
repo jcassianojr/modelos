@@ -1,8 +1,9 @@
 # Botoes e Icones
+[Voltar ao indice](../index.md)
 
 # Botoes e Icones
 
-[Contéudo](Conteudo.md) ››
+[Cont??udo](Conteudo.md) ??????
 
 [![Parent](lib/imgarrowup.png)](Conteudo.md) [![Previous](lib/imgarrowleft.png)](Indexar.md) [![Next](lib/imgarrowright.png)](fotos.md)
 
@@ -18,31 +19,31 @@
 
 
 
-**Tomadas de Decisões**
+**Tomadas de Decis??es**
 
 ![Image](lib/libNewItem17.png)Cancela um Processo
 
 ![Image](lib/libNewItem20.png)Inicia Um Processo Confirma
 
-![Image](lib/libNewItem27.png)Retornar 
+![Image](lib/libNewItem27.png)Retornar??
 
 
 
-**Manutenção de Cadastro**
+**Manuten????o de Cadastro**
 
-![Image](lib/libNewItem26.png)Incluir um Registro 
+![Image](lib/libNewItem26.png)Incluir um Registro??
 
-![Image](lib/libNewItem25.png)Deletar um Registro 
+![Image](lib/libNewItem25.png)Deletar um Registro??
 
 
 
-**Movimentação nos Cadastro**
+**Movimenta????o nos Cadastro**
 
 ![Image](lib/libNewItem6.png)Vai Primeiro Registro do Cadastro
 
 ![Image](lib/libNewItem24.png)Retorna um Registro
 
-![Image](lib/libNewItem23.png)Avança um Registro
+![Image](lib/libNewItem23.png)Avan??a um Registro
 
 ![Image](lib/libNewItem7.png)Vai para o Ultimo Registro
 
@@ -52,12 +53,12 @@
 
 
 
-**Impressão**
+**Impress??o**
 
 ![Image](lib/libNewItem21.png)Imprimir/Visualizar
 
-![Image](lib/libNewItem22.png)Chama Tela Configuração da Impressora do Windows
+![Image](lib/libNewItem22.png)Chama Tela Configura????o da Impressora do Windows
 
 
-Copyright © /<Dates/> by /<Authors/>. All Rights Reserved.
+Copyright ?? /<Dates/> by /<Authors/>. All Rights Reserved.
 

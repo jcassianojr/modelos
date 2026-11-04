@@ -1,4 +1,5 @@
 Modulo de Analise Viabilidade
+[Voltar ao indice](index.md)
 
 [viabili_alteracoes](alteracoes/viabili_alteracoes.md)
 
@@ -6,7 +7,7 @@ Modulo de Analise Viabilidade
 		
 ## Table of contents
 
-- [Contéudo](padrao/Conteudo.md)
+- [Cont??udo](padrao/Conteudo.md)
   - [Acessando o Sistema](padrao/AcessandooSistema.md)
   - [Indexar](padrao/Indexar.md)
   - [Botoes e Icones](padrao/BotoeseIcones.md)
@@ -19,4 +20,4 @@ Modulo de Analise Viabilidade
 - [mensagens](padrao/mensagens.md)
   - [Mensagens](padrao/Mensagens1.md)
   - [Mensagens Nova](padrao/MensagensNova.md)
-  - [Mensagens Configuraçao](padrao/MensagensConfiguracao.md)
+  - [Mensagens Configura??ao](padrao/MensagensConfiguracao.md)

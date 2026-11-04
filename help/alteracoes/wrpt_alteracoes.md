@@ -1,4 +1,5 @@
 23/07/2026:
+[Voltar ao indice](../index.md)
   * Icones menu configuracao
   * log de alteracoes em md
   

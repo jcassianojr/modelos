@@ -1,4 +1,5 @@
 Modulo Sintegra
+[Voltar ao indice](index.md)
 
 [sistema_alteracoes](alteracoes/sistema_alteracoes.md)
 
@@ -6,7 +7,7 @@ Modulo Sintegra
 	
 ## Table of contents
 
-- [Contéudo](padrao/Conteudo.md)
+- [Cont??udo](padrao/Conteudo.md)
   - [Acessando o Sistema](padrao/AcessandooSistema.md)
   - [Indexar](padrao/Indexar.md)
   - [Botoes e Icones](padrao/BotoeseIcones.md)
@@ -19,4 +20,4 @@ Modulo Sintegra
 - [mensagens](padrao/mensagens.md)
   - [Mensagens](padrao/Mensagens1.md)
   - [Mensagens Nova](padrao/MensagensNova.md)
-  - [Mensagens Configuraçao](padrao/MensagensConfiguracao.md)
+  - [Mensagens Configura??ao](padrao/MensagensConfiguracao.md)

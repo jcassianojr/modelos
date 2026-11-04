@@ -1,33 +1,34 @@
-# Mensagens Configuraçao
+# Mensagens Configura??ao
+[Voltar ao indice](../index.md)
 
 
-[mensagens](mensagens.md) ››
+[mensagens](mensagens.md) ??????
 
 [![Parent](lib/imgarrowup.png)](mensagens.md) [![Previous](lib/imgarrowleft.png)](MensagensNova.md)
 
-Configura os Usuário que Receberão as Mensagens
+Configura os Usu??rio que Receber??o as Mensagens
 
 ![Image](lib/libbm20.png)
 
 **Campos**
 
-Erro= Código do Erro ou da Mensagem
+Erro= C??digo do Erro ou da Mensagem
 
 Assunto = Assunto da Mensagem
 
-**Botões**
+**Bot??es**
 
-Incluir: Inclui um usuário para receber a mensagem
+Incluir: Inclui um usu??rio para receber a mensagem
 
-Excluir: Exclui um usuário de receber a mensagem
+Excluir: Exclui um usu??rio de receber a mensagem
 
 {bmc bm2.BMP}Ajuda: Chama esta Tela
 
 
-Veja Também
+Veja Tamb??m
 
-[Botões e Ícones](BotoeseIcones.md)
+[Bot??es e ??cones](BotoeseIcones.md)
 
 
-Copyright © /<Dates/> by /<Authors/>. All Rights Reserved.
+Copyright ?? /<Dates/> by /<Authors/>. All Rights Reserved.
 

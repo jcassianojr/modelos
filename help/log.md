@@ -1,6 +1,7 @@
 # log
+[Voltar ao indice](index.md)
 
-arquivos de log dos módulos e aplicativos
+arquivos de log dos m??dulos e aplicativos
 
 ***
 

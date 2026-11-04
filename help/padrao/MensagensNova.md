@@ -1,12 +1,13 @@
 # Mensagens Nova
+[Voltar ao indice](../index.md)
 
-[mensagens](mensagens.md) ››
+[mensagens](mensagens.md) ??????
 
 [![Parent](lib/imgarrowup.png)](mensagens.md) [![Previous](lib/imgarrowleft.png)](Mensagens1.md) [![Next](lib/imgarrowright.png)](MensagensConfiguracao.md)
 
 ![Image](lib/libbm19.png)
 
-Cria uma Mensagem para outro Usuário do Sistema
+Cria uma Mensagem para outro Usu??rio do Sistema
 
 
 
@@ -16,9 +17,9 @@ Numero: Numero Interno do Sistema
 
 Erro: AVULSA
 
-Data/Hora da Criação da Mensagem
+Data/Hora da Cria????o da Mensagem
 
-De: Quem Emitiu a Mensagem(Ou Usuário utilizado do sistema)
+De: Quem Emitiu a Mensagem(Ou Usu??rio utilizado do sistema)
 
 **Campos a Preencher**
 
@@ -26,9 +27,9 @@ Destino: A quem se destina a mensagem
 
 Assunto: Assunto da Mensagem
 
-Texto: Conteúdo da Mensagem
+Texto: Conte??do da Mensagem
 
-**Botões**
+**Bot??es**
 
 {bmc bm4.BMP}Envia a Mensagem
 
@@ -37,5 +38,5 @@ Texto: Conteúdo da Mensagem
 
 
 
-Copyright © /<Dates/> by /<Authors/>. All Rights Reserved.
+Copyright ?? /<Dates/> by /<Authors/>. All Rights Reserved.
 

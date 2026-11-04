@@ -1,4 +1,5 @@
-Modulo Controle Qualidade - Lista Alterações
+Modulo Controle Qualidade - Lista Altera????es
+[Voltar ao indice](../index.md)
 
 23/07/2026:
      * Alteracoes em  controle e  md

@@ -1,4 +1,5 @@
 Modulo Controle de Ferramental
+[Voltar ao indice](index.md)
 
 [ferramen_alteracoes](alteracoes/ferramen_alteracoes.md)
 
@@ -6,7 +7,7 @@ Modulo Controle de Ferramental
 
 ## Table of contents
 
-- [Contéudo](padrao/Conteudo.md)
+- [Cont??udo](padrao/Conteudo.md)
   - [Acessando o Sistema](padrao/AcessandooSistema.md)
   - [Indexar](padrao/Indexar.md)
   - [Botoes e Icones](padrao/BotoeseIcones.md)
@@ -19,4 +20,4 @@ Modulo Controle de Ferramental
 - [mensagens](padrao/mensagens.md)
   - [Mensagens](padrao/Mensagens1.md)
   - [Mensagens Nova](padrao/MensagensNova.md)
-  - [Mensagens Configuraçao](padrao/MensagensConfiguracao.md)
+  - [Mensagens Configura??ao](padrao/MensagensConfiguracao.md)

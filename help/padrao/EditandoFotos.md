@@ -1,18 +1,19 @@
 # Editando Fotos
+[Voltar ao indice](../index.md)
 
-[fotos](fotos.md) ››
+[fotos](fotos.md) ??????
 
 [![Parent](lib/imgarrowup.png)](fotos.md) [![Previous](lib/imgarrowleft.png)](EscolhendoFoto.md) [![Next](lib/imgarrowright.png)](VisualizandoArquivosFotoImagens.md)
 
-Editando Tamanho Foto 
+Editando Tamanho Foto??
 
-Se faz necessario editar a imagem quando 
+Se faz necessario editar a imagem quando??
 
 ao anexar a imagem apresenta mensagem tamanho de imagem muito grande
 
 Voce pode usar varios aplicativos de fotos entre eles o paint
 
-Abra a foto  com o paint
+Abra a foto ??com o paint
 
 ![Image](lib/libNewItem40.png)
 
@@ -39,18 +40,18 @@ Entre no Menu arquivo e escolha opcao salvar como jpg
 
 ![Image](lib/libNewItem36.png)
 
-Encerre a Ediçao Escolha no Menu Arquivo a opçao Sair 
+Encerre a Edi??ao Escolha no Menu Arquivo a op??ao Sair??
 
-Obs: Maior Informaçoes podem ser obtidas no proprio manual Paint
+Obs: Maior Informa??oes podem ser obtidas no proprio manual Paint
 
 Escolha Topicos de Ajudas no Menu Ajuda
 
-Este Comandos so funcionam se a opçao Incluir Imagem ja foi feita
+Este Comandos so funcionam se a op??ao Incluir Imagem ja foi feita
 
-caso contrario ao clicar com o Botao Direito nao aparecera as opções
+caso contrario ao clicar com o Botao Direito nao aparecera as op????es
 
 editar abrir.
 
 
-Copyright © /<Dates/> by /<Authors/>. All Rights Reserved.
+Copyright ?? /<Dates/> by /<Authors/>. All Rights Reserved.
 

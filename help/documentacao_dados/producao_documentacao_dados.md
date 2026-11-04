@@ -1,4 +1,5 @@
 # Dicionario de Estruturas de Dados do Projeto
+[Voltar ao indice](../index.md)
 > Varredura automatica realizada em: 09/09/2026
 
 ## Tabela DBF: `bs1`

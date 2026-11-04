@@ -1,4 +1,5 @@
 # Dicionario de Estruturas de Dados do Projeto
+[Voltar ao indice](../index.md)
 > Varredura automatica realizada em: 27/07/2026
 
 

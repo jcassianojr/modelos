@@ -1,4 +1,5 @@
 # mana5
+[Voltar ao indice](index.md)
 
 [mana5_alteracoes](alteracoes/mana5_alteracoes.md)
 

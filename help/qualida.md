@@ -1,4 +1,5 @@
 Modulo Controle de Qualidade
+[Voltar ao indice](index.md)
 
 
 [qualida_alteracoes](alteracoes/qualida_alteracoes.md)
@@ -6,7 +7,7 @@ Modulo Controle de Qualidade
 [qualida_documentacao_dados](documentacao_dados/qualida_documentacao_dados.md)
 		
 
-- [Contéudo](padrao/Conteudo.md)
+- [Cont??udo](padrao/Conteudo.md)
   - [Acessando o Sistema](padrao/AcessandooSistema.md)
   - [Indexar](padrao/Indexar.md)
   - [Botoes e Icones](padrao/BotoeseIcones.md)
@@ -19,4 +20,4 @@ Modulo Controle de Qualidade
 - [mensagens](padrao/mensagens.md)
   - [Mensagens](padrao/Mensagens1.md)
   - [Mensagens Nova](padrao/MensagensNova.md)
-  - [Mensagens Configuraçao](padrao/MensagensConfiguracao.md)
+  - [Mensagens Configura??ao](padrao/MensagensConfiguracao.md)

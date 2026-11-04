@@ -1,13 +1,14 @@
 Passos  Apagar Trocar Senha Wrpt/controle
-Menu->configurações
-menu->usuário
-lista->escolher usuário
-botão->editar
-botão->zerar senha
-botão->gravar
-lista->escolher usuário
-botão->senha
+[Voltar ao indice](../index.md)
+Menu->configura????es
+menu->usu??rio
+lista->escolher usu??rio
+bot??o->editar
+bot??o->zerar senha
+bot??o->gravar
+lista->escolher usu??rio
+bot??o->senha
 preencher->senha (deixe em branco)
 preencher->nova senha (8digitos)
 preencher->confirma senha(8digitos igual anterior)
-botão->ok
+bot??o->ok

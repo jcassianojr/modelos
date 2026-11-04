@@ -1,4 +1,5 @@
 Modulo Planejamento e controle Producao
+[Voltar ao indice](index.md)
 
 [pcp_alteracoes](alteracoes/pcp_alteracoes.md)
 
@@ -6,7 +7,7 @@ Modulo Planejamento e controle Producao
 		
 ## Table of contents
 
-- [Contéudo](padrao/Conteudo.md)
+- [Cont??udo](padrao/Conteudo.md)
   - [Acessando o Sistema](padrao/AcessandooSistema.md)
   - [Indexar](padrao/Indexar.md)
   - [Botoes e Icones](padrao/BotoeseIcones.md)
@@ -19,4 +20,4 @@ Modulo Planejamento e controle Producao
 - [mensagens](padrao/mensagens.md)
   - [Mensagens](padrao/Mensagens1.md)
   - [Mensagens Nova](padrao/MensagensNova.md)
-  - [Mensagens Configuraçao](padrao/MensagensConfiguracao.md)
+  - [Mensagens Configura??ao](padrao/MensagensConfiguracao.md)
